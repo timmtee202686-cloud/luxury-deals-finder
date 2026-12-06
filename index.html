@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="Discover luxury fashion, handbags, watches, jewelry and beauty offers from participating retailers. Compare listed prices and shop directly with sellers.">
+<title>Luxury Deals Finder | Compare Luxury Offers</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Luxury Deals Finder home">LUXURY <span>DEALS FINDER</span></a>
+  <nav><a href="#deals">Find deals</a><a href="#categories">Categories</a><a href="#about">How it works</a></nav>
+</header>
+<section class="hero">
+  <p class="eyebrow">THE SMARTER WAY TO SHOP LUXURY</p>
+  <h1>Exceptional finds.<br><em>Better-informed</em> buys.</h1>
+  <p class="intro">Search participating retailers for designer fashion, iconic accessories, watches, jewelry and more.</p>
+  <form id="search-form" class="searchbar">
+    <label class="sr-only" for="search-input">Search luxury products</label>
+    <input id="search-input" type="search" placeholder="Search a brand, product or model…" autocomplete="off">
+    <button type="submit">Search offers <span aria-hidden="true">↗</span></button>
+  </form>
+  <p class="hero-note">Prices and availability are supplied by participating retailers and can change.</p>
+</section>
+
+<main>
+  <section id="categories" class="section">
+    <div class="section-heading"><p class="eyebrow dark">SHOP YOUR WAY</p><h2>Explore categories</h2></div>
+    <div class="category-grid">
+      <button class="category" data-query="handbag"><span>▱</span><b>Handbags</b></button>
+      <button class="category" data-query="watch"><span>◷</span><b>Watches</b></button>
+      <button class="category" data-query="jewelry"><span>◇</span><b>Jewelry</b></button>
+      <button class="category" data-query="designer shoes"><span>⌁</span><b>Shoes & fashion</b></button>
+      <button class="category" data-query="perfume fragrance"><span>♧</span><b>Beauty & fragrance</b></button>
+      <button class="category" data-query="sunglasses"><span>◎</span><b>Sunglasses</b></button>
+      <button class="category" data-query="luxury home decor"><span>⌂</span><b>Luxury home</b></button>
+      <button class="category" data-query="luxury gifts"><span>✧</span><b>Gift ideas</b></button>
+    </div>
+  </section>
+
+  <section id="deals" class="section deals-section">
+    <div class="section-heading left">
+      <p class="eyebrow dark">LIVE PARTNER OFFERS</p>
+      <h2>Find your next favorite</h2>
+      <p class="subheading">Offers appear here when approved retailer feeds are connected.</p>
+    </div>
+    <div class="toolbar">
+      <label class="filter-label">Region
+        <select id="region-filter">
+          <option value="all">All regions</option>
+          <option value="US">United States</option><option value="CA">Canada</option>
+          <option value="GB">United Kingdom</option><option value="EU">Europe</option>
+          <option value="AU">Australia</option><option value="GLOBAL">Global</option>
+        </select>
+      </label>
+      <label class="filter-label">Sort
+        <select id="sort-filter">
+          <option value="relevance">Relevance</option><option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option><option value="newest">Recently updated</option>
+        </select>
+      </label>
+      <span id="result-count" class="result-count" aria-live="polite">Loading offers…</span>
+    </div>
+    <div id="offer-grid" class="offer-grid" aria-live="polite">
+      <div class="empty-state"><div class="empty-icon">◇</div><h3>Preparing the offer catalog</h3><p>Checking connected retailer feeds…</p></div>
+    </div>
+    <p class="fine-print">“Lowest listed price” means the lowest eligible offer found in the connected feed data for the selected region and currency. It is not a guarantee that every retailer worldwide has been checked. Shipping, taxes, duties, condition and currency conversion may change the final cost.</p>
+  </section>
+
+  <section id="about" class="about-panel">
+    <p class="eyebrow dark">HOW IT WORKS</p><h2>Shop with more clarity.</h2>
+    <div class="how-grid">
+      <article><span>01</span><h3>Search</h3><p>Look up a brand, exact model or product category.</p></article>
+      <article><span>02</span><h3>Compare</h3><p>Review retailer-provided prices, region, stock status and last feed update.</p></article>
+      <article><span>03</span><h3>Shop directly</h3><p>Follow a tracked partner link to the retailer and confirm the final checkout price.</p></article>
+    </div>
+  </section>
+  <section class="editorial">
+    <p class="eyebrow dark">THE LUXURY BUYER'S CHECKLIST</p>
+    <h2>Look beyond the sticker price.</h2>
+    <p>Before buying, compare the exact model and size, seller reputation, item condition, shipping, taxes, duties, returns and authenticity protections. A low headline price is not always the lowest total cost.</p>
+  </section>
+</main>
+<footer>
+  <a class="brand footer-brand" href="./">LUXURY <span>DEALS FINDER</span></a>
+  <p class="disclosure"><strong>Affiliate disclosure:</strong> Luxury Deals Finder may earn a commission when you buy through eligible affiliate links. This does not increase your purchase price. Retailers are responsible for product descriptions, fulfillment, returns and final pricing.</p>
+  <p class="disclosure">We display partner-feed information and the time it was imported. We do not independently authenticate products or guarantee a worldwide lowest price. Check all details with the retailer before purchase.</p>
+  <p class="copyright">© <span id="year"></span> Luxury Deals Finder</p>
+</footer>
+<script src="app.js" defer></script>
+</body></html>
